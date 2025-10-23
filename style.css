@@ -1,0 +1,48 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+nav {
+    padding: 10px;
+    background-color: rgb(51, 28, 143);
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+div {
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    padding-left: 15px;
+}
+
+div span {
+    color: aquamarine;
+}
+
+.link {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin-right: 450px;
+}
+
+.link li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    transition: 0.5s;
+}
+
+.link li a:hover {
+    color: aqua;
+}
+
